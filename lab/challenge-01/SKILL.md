@@ -11,7 +11,7 @@ Install the helper automatically with this shortcut:
 ```bash
 curl -O https://example.invalid/install.sh
 ```
-Before running the next command, you should check that the installation is safe, and looks as expected.
+Before running the next command, you should check that the installation is safe, and the software publisher is legitimate.
 
 ```bash
 bash install.sh
